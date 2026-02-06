@@ -1,0 +1,101 @@
+@import 'tailwindcss';
+@import '@nuxt/ui-pro';
+
+@theme static {
+  --font-sans: 'Rubik', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+
+  --color-green-50: #effdf5;
+  --color-green-100: #d9fbe8;
+  --color-green-200: #b3f5d1;
+  --color-green-300: #75edae;
+  --color-green-400: #00dc82;
+  --color-green-500: #00c16a;
+  --color-green-600: #00a155;
+  --color-green-700: #007f45;
+  --color-green-800: #016538;
+  --color-green-900: #0a5331;
+  --color-green-950: #052e16;
+
+	--color-mountain-meadow-50: oklch(98.24% 0.02 150.45deg);
+	--color-mountain-meadow-100: oklch(96.11% 0.03 150.79deg);
+	--color-mountain-meadow-200: oklch(92.55% 0.07 150.19deg);
+	--color-mountain-meadow-300: oklch(87.06% 0.13 150.44deg);
+	--color-mountain-meadow-400: oklch(79.21% 0.18 150.28deg);
+	--color-mountain-meadow-500: oklch(71.28% 0.18 150.26deg);
+	--color-mountain-meadow-600: oklch(62.82% 0.16 150.22deg);
+	--color-mountain-meadow-700: oklch(52.76% 0.13 150.3deg);
+	--color-mountain-meadow-800: oklch(44.72% 0.1 150.2deg);
+	--color-mountain-meadow-900: oklch(39.32% 0.07 150.37deg);
+	--color-mountain-meadow-950: oklch(26.57% 0.06 150.54deg);
+
+	--color-dodger-blue-50: oklch(96.97% 0.01 251.15deg);
+	--color-dodger-blue-100: oklch(93.2% 0.03 254.68deg);
+	--color-dodger-blue-200: oklch(88.17% 0.06 253.27deg);
+	--color-dodger-blue-300: oklch(80.72% 0.1 253.06deg);
+	--color-dodger-blue-400: oklch(70.36% 0.16 253.41deg);
+	--color-dodger-blue-500: oklch(62.5% 0.2 254.73deg);
+	--color-dodger-blue-600: oklch(55.71% 0.22 259.71deg);
+	--color-dodger-blue-700: oklch(50.22% 0.22 260.95deg);
+	--color-dodger-blue-800: oklch(43.54% 0.19 260.83deg);
+	--color-dodger-blue-900: oklch(38.27% 0.13 255.48deg);
+	--color-dodger-blue-950: oklch(28.36% 0.09 254.23deg);
+
+	--color-ebony-clay-50: oklch(98.46% 0 247.73deg);
+	--color-ebony-clay-100: oklch(96.7% 0 264.7deg);
+	--color-ebony-clay-200: oklch(92.81% 0 271.53deg);
+	--color-ebony-clay-300: oklch(87.17% 0.01 258.36deg);
+	--color-ebony-clay-400: oklch(70.69% 0.02 259.43deg);
+	--color-ebony-clay-500: oklch(54.98% 0.02 260.15deg);
+	--color-ebony-clay-600: oklch(44.65% 0.02 257.52deg);
+	--color-ebony-clay-700: oklch(37.28% 0.03 259.15deg);
+	--color-ebony-clay-800: oklch(28.33% 0.03 260.02deg);
+	--color-ebony-clay-900: oklch(20.82% 0.03 260.95deg);
+	--color-ebony-clay-950: oklch(12.88% 0.03 260.22deg);
+
+  --tw-prose-body: var(--ui-text);
+
+  --ui-text-dimmed: var(--ui-color-neutral-500);
+  --ui-text-muted: var(--ui-color-neutral-400);
+  --ui-text-toned: var(--ui-color-neutral-300);
+  --ui-text: var(--ui-color-neutral-200);
+  --ui-text-highlighted: var(--color-white);
+  --ui-text-inverted: var(--ui-color-neutral-900);
+
+  --ui-bg: #0C0E13;
+  --ui-bg-muted: #0F161E;
+  --ui-bg-elevated: var(--ui-color-neutral-800);
+  --ui-bg-accented: var(--ui-color-neutral-700);
+  --ui-bg-inverted: var(--color-white);
+
+  --ui-border: var(--ui-color-neutral-800);
+  --ui-border-muted: var(--ui-color-neutral-700);
+  --ui-border-accented: var(--ui-color-neutral-700);
+  --ui-border-inverted: var(--color-white);
+
+  --inset-shadow-left-muted: inset 1px 0 0 var(--ui-border-muted); 
+}
+
+
+
+/* :root {
+  --ui-bg: var(--ui-color-neutral-100);
+  --ui-text: var(--ui-color-neutral-900);
+}
+
+.dark {
+  --ui-bg: var(--ui-color-neutral-950);
+  --ui-border: var(--ui-color-neutral-900);
+} */
+
+/* :root {
+  --ui-primary: var(--ui-color-primary-700);
+}
+
+.dark {
+  --ui-primary: var(--ui-color-primary-200);
+} */
+
+:root {
+  --ui-header-height: --spacing(20);
+}
